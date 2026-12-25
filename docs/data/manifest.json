@@ -1,5 +1,6 @@
 {
   "dates": {
+    "2026-12-25": {},
     "2026-12-24": {},
     "2026-12-23": {},
     "2026-12-22": {},
@@ -686,9 +687,9 @@
     },
     "2026-03-03": {}
   },
-  "last_updated": "2026-12-24T12:52:28.949590+00:00",
+  "last_updated": "2026-12-25T12:43:34.173625+00:00",
   "cruise_lines": [
-    "explora_journeys",
-    "oceania_cruises"
+    "oceania_cruises",
+    "explora_journeys"
   ]
 }
